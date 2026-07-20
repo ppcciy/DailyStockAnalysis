@@ -1,0 +1,90 @@
+﻿e:\Desktop\DailyStockAnalysis\.venv\Scripts\python.exe :   error: subprocess-exited-with-error
+At line:15 char:7822
++ ... pgrep\bin'; e:\Desktop\DailyStockAnalysis\.venv\Scripts\python.exe sc ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (  error: subprocess-exited-with-error:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  
+  × Preparing metadata (pyproject.toml) did not run successfully.
+  │ exit code: 1
+  ╰─> [52 lines of output]
+      Python reports platform: win-amd64
+      Computed rustc target triple: x86_64-pc-windows-msvc
+      Installation directory: C:\Users\王婧怡\AppData\Local\puccinialin\puccinialin\Cache
+      Checking for Rust toolchain....
+      Rust not found, installing into a temporary directory
+      Traceback (most recent call last):
+        File "C:\Users\王婧怡\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\pathlib.py", line 1116, in mk
+dir
+          os.mkdir(self, mode)
+      FileNotFoundError: [WinError 3] 系统找不到指定的路径。: 'C:\\Users\\王婧怡\\AppData\\Local\\puccinialin\\puccinialin\\Cache\\ru
+stup-init'
+      
+      During handling of the above exception, another exception occurred:
+      
+      Traceback (most recent call last):
+        File "C:\Users\王婧怡\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\pathlib.py", line 1116, in mk
+dir
+          os.mkdir(self, mode)
+      FileNotFoundError: [WinError 3] 系统找不到指定的路径。: 'C:\\Users\\王婧怡\\AppData\\Local\\puccinialin\\puccinialin\\Cache'
+      
+      During handling of the above exception, another exception occurred:
+      
+      Traceback (most recent call last):
+        File "C:\Users\王婧怡\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\pathlib.py", line 1116, in mk
+dir
+          os.mkdir(self, mode)
+      FileNotFoundError: [WinError 3] 系统找不到指定的路径。: 'C:\\Users\\王婧怡\\AppData\\Local\\puccinialin\\puccinialin'
+      
+      During handling of the above exception, another exception occurred:
+      
+      Traceback (most recent call last):
+        File "E:\Desktop\DailyStockAnalysis\.venv\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process
+.py", line 353, in <module>
+          main()
+        File "E:\Desktop\DailyStockAnalysis\.venv\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process
+.py", line 335, in main
+          json_out['return_val'] = hook(**hook_input['kwargs'])
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "E:\Desktop\DailyStockAnalysis\.venv\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process
+.py", line 149, in prepare_metadata_for_build_wheel
+          return hook(metadata_directory, config_settings)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "C:\Users\王婧怡\AppData\Local\Temp\pip-build-env-4_w5fvac\overlay\Lib\site-packages\maturin\__init__.py", li
+ne 191, in prepare_metadata_for_build_wheel
+          output = subprocess.check_output(["cargo", "--version"], env=_get_env()).decode("utf-8", "ignore")
+                                                                       ^^^^^^^^^^
+        File "C:\Users\王婧怡\AppData\Local\Temp\pip-build-env-4_w5fvac\overlay\Lib\site-packages\maturin\__init__.py", li
+ne 76, in _get_env
+          extra_env = setup_rust()
+                      ^^^^^^^^^^^^
+        File "C:\Users\王婧怡\AppData\Local\Temp\pip-build-env-4_w5fvac\normal\Lib\site-packages\puccinialin\_setup_rust.p
+y", line 116, in setup_rust
+          rustup_init_dir.mkdir(parents=True, exist_ok=True)
+        File "C:\Users\王婧怡\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\pathlib.py", line 1120, in mk
+dir
+          self.parent.mkdir(parents=True, exist_ok=True)
+        File "C:\Users\王婧怡\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\pathlib.py", line 1120, in mk
+dir
+          self.parent.mkdir(parents=True, exist_ok=True)
+        File "C:\Users\王婧怡\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\pathlib.py", line 1120, in mk
+dir
+          self.parent.mkdir(parents=True, exist_ok=True)
+        File "C:\Users\王婧怡\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\pathlib.py", line 1116, in mk
+dir
+          os.mkdir(self, mode)
+      PermissionError: [WinError 5] 拒绝访问。: 'C:\\Users\\王婧怡\\AppData\\Local\\puccinialin'
+      [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+error: metadata-generation-failed
+
+× Encountered error while generating package metadata.
+╰─> See above for output.
+
+note: This is an issue with the package mentioned above, not pip.
+hint: See above for details.
+
+[notice] A new release of pip is available: 24.0 -> 26.1.2
+[notice] To update, run: E:\Desktop\DailyStockAnalysis\.venv\Scripts\python.exe -m pip install --upgrade pip
